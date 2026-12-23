@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Agent(vc-jobs-scout)",
+      "Agent(pe-jobs-scout)",
+      "Agent(events-scout)",
+      "Agent(family-office-jobs-scout)",
+      "Agent(cv-jobs-scout)",
+      "Agent(watchlist-scout)",
+      "Agent(finance-jobs-scout)",
+      "Agent(berlin-startups-scout)",
+      "WebSearch",
+      "WebFetch",
+      "Read(/data/**)",
+      "Read(/docs/**)",
+      "Read(/.claude/agents/**)",
+      "Glob",
+      "Grep",
+      "Edit(/data/inbox/**)"
+    ]
+  }
+}
